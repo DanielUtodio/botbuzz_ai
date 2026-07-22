@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BotBuzz AI - Hero Section</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-slate-950 text-white font-sans min-h-screen">
+
+  <!-- Background Glow Effect -->
+  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-5xl h-72 bg-indigo-600/20 blur-3xl pointer-events-none -z-10"></div>
+
+  <!-- Header / Navigation -->
+  <header class="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between border-b border-slate-800">
+    <!-- Logo -->
+    <div class="flex items-center gap-2">
+      <div class="w-9 h-9 rounded-lg bg-indigo-600 flex items-center justify-center">
+        <i data-lucide="bot" class="w-5 h-5 text-white"></i>
+      </div>
+      <span class="text-xl font-bold tracking-tight">BotBuzz<span class="text-indigo-400">.ai</span></span>
+    </div>
+
+    <!-- Links -->
+    <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300">
+      <a href="#" class="hover:text-white">Features</a>
+      <a href="#" class="hover:text-white">Agents</a>
+      <a href="#" class="hover:text-white">Pricing</a>
+    </nav>
+
+    <!-- Buttons -->
+    <div class="flex items-center gap-3 text-sm font-medium">
+      <a href="#" class="text-slate-300 hover:text-white px-3 py-2">Sign In</a>
+      <a href="#" class="bg-indigo-600 hover:bg-indigo-500 text-white px-4 py-2 rounded-lg">Get Started</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="max-w-4xl mx-auto px-6 pt-16 pb-12 text-center">
+    
+    <!-- Announcement Badge -->
+    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-950 border border-indigo-800 text-indigo-300 text-xs font-semibold mb-6">
+      <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+      <span>BotBuzz AI v2.0 is live</span>
+    </div>
+
+    <!-- Main Heading -->
+    <h1 class="text-4xl sm:text-6xl font-bold tracking-tight text-white leading-tight">
+      Next-Gen AI Chat Assistant for Your <span class="text-indigo-400">Workflow</span>
+    </h1>
+
+    <!-- Subtitle -->
+    <p class="mt-4 text-base sm:text-lg text-slate-400 max-w-xl mx-auto">
+      Automate customer support, streamline team chat, and build custom AI agents in minutes.
+    </p>
+
+    <!-- Call to Action Buttons -->
+    <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href="/dash" class="w-full sm:w-auto flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-500 text-white font-medium px-6 py-3 rounded-lg transition">
+        <span>Start Chat</span>
+        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </a>
+      <a href="#" class="w-full sm:w-auto flex items-center justify-center gap-2 bg-slate-900 border border-slate-800 hover:bg-slate-800 text-slate-200 font-medium px-6 py-3 rounded-lg transition">
+        <i data-lucide="play-circle" class="w-4 h-4 text-indigo-400"></i>
+        <span>Watch Demo</span>
+      </a>
+    </div>
+
+    <!-- Chat App Preview Card -->
+    <div class="mt-12 rounded-xl border border-slate-800 bg-slate-900 p-4 text-left shadow-2xl">
+      
+      <!-- Top Window Bar -->
+      <div class="flex items-center gap-1.5 pb-3 border-b border-slate-800 mb-4">
+        <div class="w-3 h-3 rounded-full bg-red-500"></div>
+        <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+        <div class="w-3 h-3 rounded-full bg-green-500"></div>
+      </div>
+
+      <!-- Chat Bubble Container -->
+      <div class="space-y-4 text-sm">
+        <!-- AI Message -->
+        <div class="flex gap-3 max-w-md">
+          <div class="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center shrink-0">
+            <i data-lucide="bot" class="w-4 h-4 text-white"></i>
+          </div>
+          <div class="bg-slate-800 border border-slate-700 p-3 rounded-2xl rounded-tl-none text-slate-200">
+            Hello! How can BotBuzz AI help you today?
+          </div>
+        </div>
+
+        <!-- User Message -->
+        <div class="flex gap-3 max-w-md ml-auto flex-row-reverse">
+          <div class="w-8 h-8 rounded-lg bg-purple-600 flex items-center justify-center text-xs font-bold shrink-0">
+            YOU
+          </div>
+          <div class="bg-indigo-600 text-white p-3 rounded-2xl rounded-tr-none">
+            Can you help me build a customer support chatbot?
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Lucide Icons Script -->
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
