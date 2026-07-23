@@ -3,7 +3,7 @@
 
 {% block content %}
     <!-- Chat Messages Container -->
-    <div class="flex-1 overflow-y-auto p-6 space-y-6">
+    <div  id="chatMessages" class="flex-1 overflow-y-auto p-6 space-y-6">
       
       <!-- Bot Message -->
       <div class="flex gap-4 max-w-3xl">
@@ -56,11 +56,12 @@
               <i data-lucide="paperclip" class="w-5 h-5"></i>
             </button>
             <input 
+            id="messageInput"
               type="text" 
               placeholder="Ask BotBuzz anything..." 
               class="w-full bg-transparent outline-none text-sm text-white placeholder-slate-500 px-2"
             />
-            <button class="bg-indigo-600 hover:bg-indigo-500 text-white p-2 rounded-lg transition">
+            <button id="sendButton" class="bg-indigo-600 hover:bg-indigo-500 text-white p-2 rounded-lg transition">
               <i data-lucide="send" class="w-4 h-4"></i>
             </button>
           </div>
@@ -69,5 +70,37 @@
     </div>
 
     
+    <script>
+  console.log("js is running")
+  const messageInput = document.getElementById("messageInput")
+  const sendButton = document.getElementById("sendButton")
+   
+  sendButton.addEventListener('click', async ()=> {
+    console.log("button clicked")
+    const message = messageInput.value.trim();
+    if (!message) {
+      alert("cannot send empty message")
+      return
+    }
+    try {
+      const response = await fetch("/chat", {
+        method: 'POST',
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          message: message
+        })
+      })
+      const data = await response.json()
+      console.log(`Gemini says: ${data.data}`)
+    }
+    catch (err) {
+      console.error(`error: ${err}`)
+    }
+    messageInput.value = ""
+  })
+  </script>
 
 {% endblock %}
+
