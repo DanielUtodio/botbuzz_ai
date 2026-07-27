@@ -12,7 +12,7 @@
 <body class="bg-slate-950 text-slate-100 font-sans h-max flex overflow-y-auto">
 
   <!-- SIDEBAR -->
-  <aside class="w-64 bg-slate-900 border-r border-slate-800 flex flex-col justify-between hidden md:flex shrink-0">
+  <aside class="w-64 h-screen bg-slate-900 border-r border-slate-800 flex flex-col justify-between overflow-hidden md:flex shrink-0">
     
     <!-- Top Section -->
     <div class="p-4">
@@ -88,7 +88,7 @@
     </header>
 
     
-    <section>
+    <section class="flex-1 flex h-screen p-8 flex-col overflow-y-auto">
           {% block content %}{% endblock %}
     </section>
   </main>

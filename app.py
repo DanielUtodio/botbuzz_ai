@@ -11,7 +11,7 @@ load_dotenv()
 app = Flask(__name__)
 
 model = ChatGoogleGenerativeAI(
-    model="gemini-2.5-flash-lite",
+    model="gemini-3.5-flash-lite",
     google_api_key=os.getenv("GOOGLE_API_KEY")
 )
 
@@ -39,7 +39,7 @@ def chat():
     ]
 
     response = model.invoke(messages)
-
+    print(f"Gemini says: {response.content}")
     return jsonify({
         "data": response.content
     })
