@@ -43,6 +43,6 @@ def chat():
     return jsonify({
         "data": response.content
     })
-
+  
 if __name__ == "__main__":
     app.run(debug=True, port=4000)
